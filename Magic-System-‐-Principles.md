@@ -1,5 +1,3 @@
-# Magic System: Principles
-
 ## Core Principles
 ### Magic as Energy Manipulation: 
 Magic bends reality by shaping energy from internal (life force, will), external (elements, nature), or transcendent (divine/eldritch) sources—creating, destroying, or twisting matter, energy, space, time, and consciousness.
