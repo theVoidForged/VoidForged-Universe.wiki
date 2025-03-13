@@ -1,1 +1,1 @@
-[Home](https://github.com/theVoidForged/VoidForged-Universe/wiki) | [Alignments](https://github.com/theVoidForged/VoidForged-Universe/wiki/Alignments) | [The Drek'Nar](https://github.com/theVoidForged/VoidForged-Universe/wiki/The-DrekNar)
+[Home](https://github.com/theVoidForged/VoidForged-Universe/wiki) | [Alignments](https://github.com/theVoidForged/VoidForged-Universe/wiki/Alignments) | [The Drek'Nar](https://github.com/theVoidForged/VoidForged-Universe/wiki/The-DrekNar) | [Paths of Ascension](https://github.com/theVoidForged/VoidForged-Universe/wiki/Paths-of-Ascension)
