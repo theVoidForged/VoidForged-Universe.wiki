@@ -47,71 +47,73 @@ VoidForged is a science fiction novel set in a highly advanced cyberpunk world f
 ## The Universe
 The universe of VoidForged is a vast and complex one, with many worlds, races, factions, and mysteries. The setting of VoidForged is set 150,000 years in the past, in a time when technology and magic are at their peak. The galaxy is divided into three major empires, each ruled by one of the three factions of the Drek’Nar. The Drek’Nar are a race of shapeshifting humanoid dragons who can shift between their full dragon form and a smaller humanoid form. They are the dominant species in the galaxy, with their power and influence extending far beyond their own kind.
 ### The three factions of the Drek’Nar are:
-    • The Ordo Drek’Nari Preatorium, which values order and justice. They are known for their mastery of yantric and tantric magic, as well as their use of melee combat skills and martial prowess.
-    • The Astra Drekari, which values freedom and anarchy. They are known for their mastery of elemental magic, as well as their use of cybernetic and genetic augmentations.
-    • The Unbound, which values chaos and power. They are known for their mastery of dark, forbidden magic, as well as their use of stealth and infiltration.
+* The Ordo Drek’Nari Preatorium, which values order and justice. They are known for their mastery of yantric and tantric magic, as well as their use of melee combat skills and martial prowess.
+* The Astra Drekari, which values freedom and anarchy. They are known for their mastery of elemental magic, as well as their use of cybernetic and genetic augmentations.
+* The Unbound, which values chaos and power. They are known for their mastery of dark, forbidden magic, as well as their use of stealth and infiltration.
 The three factions have been in a state of perpetual war for millennia, each seeking to dominate and subjugate the others. However, due to the advanced nature of their technology, projectile weapons such as guns are considered to be uncivilized, and as such, everyone uses melee combat skills and martial prowess or magic in combat.
-The galaxy is also home to many other races besides the Drek’Nar, such as:
-    • Humans: A versatile and adaptable race that can be found on many worlds. They are often oppressed or enslaved by the Drek’Nar, but some have managed to resist or ally with them.
-    • Elves: A graceful and elegant race that can manipulate energy with their minds. They are often seen as allies or rivals by the Drek’Nar, depending on their faction.
-Dwarves: A sturdy and industrious race that can craft anything with their hands. They are often exploited or ignored by the Drek’Nar, but some have managed to trade or fight with them.
-    • Eloshians: A gentle and compassionate race that can produce soothing pheromones with their bodies. They are often enslaved or abused by the Drek’Nar, but some have managed to escape or heal with them.
-    • Zylons: A cunning and intelligent race that can communicate with plants with their neural interface. They are often hired or betrayed by the Drek’Nar, but some have managed to spy or hack with them.
-    • Sasquans: A cheerful and friendly race that can use elemental magic with their runes and martial arts. They are often loyal or naive to the Drek’Nar, but some have managed to rebel or befriend with them.
-### The galaxy is also filled with many wonders and dangers, such as:
-    • Voidgates: Devices that allow for instant point-to-point transportation by traveling through the Void, a higher dimensional plane that can be compared to Heaven/Hell.
-    • The Void: A mysterious and perilous realm where the fallen Aethyrs (angels) live. Traveling through the Void is very dangerous, as one can encounter hostile beings or lose their sanity.
-    • Voidcraft: Spaceships equipped with Void Drives, which allow for travel into the Void. Voidcraft are often used by the Drek’Nar and their allies or enemies for exploration or warfare.
-    • Old Gods: Ancient and powerful beings who created the universe and its inhabitants. They have vanished mysteriously, leaving behind their servitor races and relics.
-    • Aethyrs: Divine beings who serve as the gods of the Drek’Nar and other races. They are divided into two factions: the fallen Aethyrs, who seek to destroy the universe, and the Aethyrs of light, who seek to preserve it.
-    • The Prophecy: A cryptic and ominous prediction that foretells the fate of the universe and its inhabitants. It involves a key figure who will either bring about salvation or destruction, depending on their choice.
+The galaxy is also home to many other races besides the Drek’Nar, below are a few examples of some of the types of beings that inhabit the universe but this is by no means an exhaustive list, however it does include a few lore specific creations in it not found in any other media:
+* Humans: A versatile and adaptable race that can be found on many worlds. They are often oppressed or enslaved by the Drek’Nar, but some have managed to resist or ally with them.
+* Elves: A graceful and elegant race that can manipulate energy with their minds. They are often seen as allies or rivals by the Drek’Nar, depending on their faction.
+* Dwarves: A sturdy and industrious race that can craft anything with their hands. They are often exploited or ignored by the Drek’Nar, but some have managed to trade or fight with them.
+* Eloshians: A gentle and compassionate race that can produce soothing pheromones with their bodies. They are often enslaved or abused by the Drek’Nar, but some have managed to escape or heal with them.
+* Zylons: A cunning and intelligent race that can communicate with plants with their neural interface. They are often hired or betrayed by the Drek’Nar, but some have managed to spy or hack with them.
+* Sasquans: A cheerful and friendly race that can use elemental magic with their runes and martial arts. They are often loyal or naive to the Drek’Nar, but some have managed to rebel or befriend with them.
+
+## The galaxy is also filled with many wonders and dangers, such as:
+
+### Voidgates: Devices that allow for instant point-to-point transportation by traveling through the Void, a higher dimensional plane that can be compared to Heaven/Hell.
+* The Void: A mysterious and perilous realm where the fallen Aethyrs (angels) live. Traveling through the Void is very dangerous, as one can encounter hostile beings or lose their sanity.
+* Voidcraft: Spaceships equipped with Void Drives, which allow for travel into the Void. Voidcraft are often used by the Drek’Nar and their allies or enemies for exploration or warfare.
+* Old Gods: Ancient and powerful beings who created the universe and its inhabitants. They have vanished mysteriously, leaving behind their servitor races and relics.
+* Aethyrs: Divine beings who serve as the gods of the Drek’Nar and other races. They are divided into two factions: the fallen Aethyrs, who seek to destroy the universe, and the Aethyrs of light, who seek to preserve it.
+* The Prophecy: A cryptic and ominous prediction that foretells the fate of the universe and its inhabitants. It involves a key figure who will either bring about salvation or destruction, depending on their choice.
 The prophecy is a central plot element of the story, as it drives the actions and motivations of many of the characters. The prophecy was revealed by Packer, who learned it from his symbiote, which is a fragment of a fallen Aethyr. The prophecy states that there will be a key figure who will either bring about salvation or destruction to the universe, depending on their choice. The key figure is Aliwa, the eloshian slave girl who has a mysterious connection to Rook. The prophecy also states that there will be two opposing forces that will try to influence her choice: the Order of the Watchers, who serve the fallen Aethyrs and seek to bring about destruction, and Packer and his allies, who oppose the fallen Aethyrs and seek to bring about salvation. The prophecy is vague and ambiguous, leaving room for interpretation and manipulation. The prophecy also has implications for the Drek’Nar and their factions, as they have their own interests and agendas regarding the fate of the universe.
+
 ### Systems
 The systems of VoidForged are the rules and mechanisms that govern the world and its inhabitants. They include magic, technology, culture, religion, and politics. The systems are complex and interrelated, creating a rich and immersive setting for the story.
+
 ### Magic
 Magic is one of the main systems of VoidForged, as it is used by many of the races and factions in the galaxy. Magic is the manipulation of energy and matter through various means, such as spells, rituals, runes, or devices. Magic can be divided into several types, such as:
-    • Yantric magic: Magic that uses geometric patterns and symbols to channel energy and create effects. Yantric magic is often used by the Drek’Nar and their allies or enemies for combat or defense.
-    • Tantric magic: Magic that uses sexual energy and emotions to channel energy and create effects. Tantric magic is often used by the Drek’Nar and their allies or enemies for pleasure or power.
-    • Elemental magic: Magic that uses the four classical elements (fire, water, earth, air) to channel energy and create effects. Elemental magic is often used by the Sasquans and their allies or enemies for harmony or destruction.
-    • Blood magic: Magic that uses blood as a source of energy and a medium for effects. Blood magic is often used by the Drek’Nar and their allies or enemies for sacrifice or domination.
-    • Dream magic: Magic that uses the dream world as a source of energy and a medium for effects. Dream magic is often used by Carter and her allies or enemies for knowledge or deception.
+* Yantric magic: Magic that uses geometric patterns and symbols to channel energy and create effects. Yantric magic is often used by the Drek’Nar and their allies or enemies for combat or defense.
+* Tantric magic: Magic that uses sexual energy and emotions to channel energy and create effects. Tantric magic is often used by the Drek’Nar and their allies or enemies for pleasure or power.
+* Elemental magic: Magic that uses the four classical elements (fire, water, earth, air) to channel energy and create effects. Elemental magic is often used by the Sasquans and their allies or enemies for harmony or destruction.
+* Blood magic: Magic that uses blood as a source of energy and a medium for effects. Blood magic is often used by the Drek’Nar and their allies or enemies for sacrifice or domination.
+* Dream magic: Magic that uses the dream world as a source of energy and a medium for effects. Dream magic is often used by Carter and her allies or enemies for knowledge or deception.
+
 ### Technology
 Technology is another main system of VoidForged, as it is used by many of the races and factions in the galaxy. Technology is the application of science and engineering to create devices and machines that perform various functions, such as transportation, communication, or warfare. Technology can be divided into several types, such as:
-    • Cybernetics: Technology that enhances or replaces biological functions with mechanical or electronic components. Cybernetics is often used by Luca and her allies or enemies for mobility or hacking.
-    • Genetics: Technology that alters or creates biological functions with genetic engineering or cloning. Genetics is often used by Zara’Khan and her allies or enemies for diversity or control.
-    • Nanotechnology: Technology that manipulates matter at the molecular or atomic level with microscopic machines or devices. Nanotechnology is often used by Mosh and her allies or enemies for repair or weaponization.
-    • Digital suspension: Technology that preserves life span by putting a body into a state of suspended animation with digital signals. Digital suspension is often used by Carter and her allies or enemies for longevity or exploration.
-    • Void Drive: Technology that allows travel into the Void with a device that creates a portal to the higher dimensional plane. Void Drive is often used by Rook and his allies or enemies for transportation or escape.
+* Cybernetics: Technology that enhances or replaces biological functions with mechanical or electronic components. Cybernetics is often used by Luca and her allies or enemies for mobility or hacking.
+* Genetics: Technology that alters or creates biological functions with genetic engineering or cloning. Genetics is often used by Zara’Khan and her allies or enemies for diversity or control.
+* Nanotechnology: Technology that manipulates matter at the molecular or atomic level with microscopic machines or devices. Nanotechnology is often used by Mosh and her allies or enemies for repair or weaponization.
+* Digital suspension: Technology that preserves life span by putting a body into a state of suspended animation with digital signals. Digital suspension is often used by Carter and her allies or enemies for longevity or exploration.
+* Void Drive: Technology that allows travel into the Void with a device that creates a portal to the higher dimensional plane. Void Drive is often used by Rook and his allies or enemies for transportation or escape.
 ### Culture
-Culture is another main system of VoidForged, as it reflects the values, beliefs, customs, and traditions of
-    • 
-the various races and factions in the galaxy. Culture influences the behavior, attitudes, and preferences of the characters and their societies. Culture can be divided into several aspects, such as:
-    • Language: The system of communication that uses words, symbols, or gestures to convey meaning. Language is often used by Carter and her allies or enemies for understanding or persuasion.
-    • Art: The expression of creativity and emotion through various forms, such as music, literature, or sculpture. Art is often used by Frida and her allies or enemies for enjoyment or inspiration.
-    • Religion: The system of beliefs and practices that relate to the divine or supernatural. Religion is often used by Aliwa and her allies or enemies for faith or healing.
-    • Ethics: The system of moral principles and values that guide actions and decisions. Ethics is often used by Murtaugh and his allies or enemies for justice or balance.
-    • Politics: The system of governance and power that regulates the affairs of a society. Politics is often used by Zara’Khan and her allies or enemies for domination or anarchy.
+Culture is another main system of VoidForged, as it reflects the values, beliefs, customs, and traditions of the various races and factions in the galaxy. Culture influences the behavior, attitudes, and preferences of the characters and their societies. Culture can be divided into several aspects, such as:
+* Language: The system of communication that uses words, symbols, or gestures to convey meaning. Language is often used by Carter and her allies or enemies for understanding or persuasion.
+* Art: The expression of creativity and emotion through various forms, such as music, literature, or sculpture. Art is often used by Frida and her allies or enemies for enjoyment or inspiration.
+* Religion: The system of beliefs and practices that relate to the divine or supernatural. Religion is often used by Aliwa and her allies or enemies for faith or healing.
+* Ethics: The system of moral principles and values that guide actions and decisions. Ethics is often used by Murtaugh and his allies or enemies for justice or balance.
+* Politics: The system of governance and power that regulates the affairs of a society. Politics is often used by Zara’Khan and her allies or enemies for domination or anarchy.
+
 ### Religion
 Religion is a sub-system of culture that relates to the divine or supernatural. Religion influences the worldview, morality, and spirituality of the characters and their societies. Religion can be divided into several aspects, such as:
-    • Gods: The divine beings who are worshiped or revered by the various races and factions in the galaxy. Gods are often associated with certain aspects or domains, such as fire, love, or justice. Gods can be divided into two factions: the fallen Aethyrs, who seek to destroy the universe, and the Aethyrs of light, who seek to preserve it.
-    • Worship: The act of showing reverence or devotion to a god or gods through various means, such as prayers, rituals, or offerings. Worship is often used by the characters and their societies to gain favor or protection from their gods.
-    • Prophecy: The prediction or revelation of future events that are related to a god or gods. Prophecy is often used by Packer and his allies or enemies to fulfill or prevent a certain fate for the universe.
+* Gods: The divine beings who are worshiped or revered by the various races and factions in the galaxy. Gods are often associated with certain aspects or domains, such as fire, love, or justice. Gods can be divided into two factions: the fallen Aethyrs, who seek to destroy the universe, and the Aethyrs of light, who seek to preserve it.
+* Worship: The act of showing reverence or devotion to a god or gods through various means, such as prayers, rituals, or offerings. Worship is often used by the characters and their societies to gain favor or protection from their gods.
+* Prophecy: The prediction or revelation of future events that are related to a god or gods. Prophecy is often used by Packer and his allies or enemies to fulfill or prevent a certain fate for the universe.
+
 ### Politics
 Politics is a sub-system of culture that relates to the governance and power of a society. Politics influences the structure, organization, and dynamics of the characters and their societies. Politics can be divided into several aspects, such as:
-    • Factions: The groups or parties that have a common interest or goal in a society. Factions are often formed by the various races and empires in the galaxy, such as the Drek’Nar, the Humans, or the Elves. Factions can also be formed by the various ideologies or agendas of the characters, such as the Order of the Watchers, Packer’s team, or Zara’Khan’s warband.
-    • Leadership: The act or position of guiding or directing a faction or society. Leadership is often held by the individuals who have the most authority, influence, or charisma in a faction or society, such as Vytharaxus, Packer, or Zara’Khan. Leadership can also be held by a group or council of individuals who share the responsibility of governing a faction or society, such as the Drek’Astran Council, the Council of Elders, or the Council of Shamans.
-    • Conflict: The act or state of opposing or competing with another faction or society. Conflict is often caused by the differences or disagreements between factions or societies over various issues, such as territory, resources, ideology, or prophecy. Conflict can also be caused by the personal or interpersonal motives of the characters, such as revenge, ambition, or love.
-    • Diplomacy: The act or skill of managing relations between factions or societies. Diplomacy is often used by the characters and their societies to resolve conflicts or achieve goals through negotiation, compromise, or alliance. Diplomacy can also be used by the characters and their societies to manipulate or deceive others through persuasion, deception, or coercion. 
-    • 
-    • The systems of VoidForged are not exhaustive, as there are many other aspects and details that can be explored and developed in the story. However, these are some of the main systems that shape the world and its inhabitants, and provide a framework for the plot and the characters. The systems are complex and interrelated, creating a rich and immersive setting for the story.
+* Factions: The groups or parties that have a common interest or goal in a society. Factions are often formed by the various races and empires in the galaxy, such as the Drek’Nar, the Humans, or the Elves. Factions can also be formed by the various ideologies or agendas of the characters, such as the Order of the Watchers, Packer’s team, or Zara’Khan’s warband.
+* Leadership: The act or position of guiding or directing a faction or society. Leadership is often held by the individuals who have the most authority, influence, or charisma in a faction or society, such as Vytharaxus, Packer, or Zara’Khan. Leadership can also be held by a group or council of individuals who share the responsibility of governing a faction or society, such as the Drek’Astran Council, the Council of Elders, or the Council of Shamans.
+* Conflict: The act or state of opposing or competing with another faction or society. Conflict is often caused by the differences or disagreements between factions or societies over various issues, such as territory, resources, ideology, or prophecy. Conflict can also be caused by the personal or interpersonal motives of the characters, such as revenge, ambition, or love.
+* Diplomacy: The act or skill of managing relations between factions or societies. Diplomacy is often used by the characters and their societies to resolve conflicts or achieve goals through negotiation, compromise, or alliance. Diplomacy can also be used by the characters and their societies to manipulate or deceive others through persuasion, deception, or coercion.  
+The systems of VoidForged are not exhaustive, as there are many other aspects and details that can be explored and developed in the story. However, these are some of the main systems that shape the world and its inhabitants, and provide a framework for the plot and the characters. The systems are complex and interrelated, creating a rich and immersive setting for the story.
  
 
 
 # The VoidForge
 
 The Voidforge: A mysterious device that can create anything from nothing, using the power of the Void. The Voidforge was created by the Old Gods, who used it to shape the universe and create life. However, the Voidforge was corrupted by the Drek’Nar, who used it to create their own twisted creations and weapons. The Voidforge is hidden in a secret location, guarded by powerful traps and enemies. The heroes discover its existence and decide to seek it out, hoping to use it to fight back against the Drek’Nar. However, they soon learn that the Voidforge is not as benevolent as they thought. The Voidforge has a mind of its own, and it demands a price for every creation. The more the heroes use it, the more they risk losing themselves to the Void.
-
-
 
 **The Voidforge**: A mysterious device that can create anything from nothing, using the power of the Void. The Voidforge was created by the Old Gods, who used it to shape the universe and create life. However, the Voidforge was corrupted by the Drek'Nar, who used it to create their own twisted creations and weapons. The Voidforge is hidden in a secret location, guarded by powerful traps and enemies. The heroes discover its existence and decide to seek it out, hoping to use it to fight back against the Drek'Nar. However, they soon learn that the Voidforge is not as benevolent as they thought. The Voidforge has a mind of its own, and it demands a price for every creation. The more the heroes use it, the more they risk losing themselves to the Void. 
 
@@ -129,7 +131,7 @@ The Voidforge is addictive and corrupting. The more the user uses it, the more t
 
 
 
-Some of the sources of fiction and mythology that I used for inspiration are:
+### Some of the sources of fiction and mythology that I used for inspiration are:
 
 The Infinity Gauntlet from Marvel Comics, a device that can grant its wielder the power to alter reality, but at a great cost.
 The Philosopher’s Stone from Harry Potter, a legendary substance that can turn any metal into gold and produce the elixir of life, but is sought after by evil forces.
@@ -149,4 +151,3 @@ The Cube from The Hitchhiker’s Guide to the Galaxy, a device that can create a
 ·	Domains: A domain is a group of stars that are under the authority or jurisdiction of a certain entity or organization. Domains can be based on political entities, such as empires, federations, or republics, or on non-political entities, such as corporations, religions, or cultures. Domains can vary in size and shape, depending on the entity and its scope and reach. Using domains as the basic unit of grouping stars can allow for a space opera story that focuses on the governance and management of different domains of space and their policies and problems.
 
 
-[The Drek'Nar](https://github.com/theVoidForged/VoidForged-Universe/wiki/The-DrekNar)
