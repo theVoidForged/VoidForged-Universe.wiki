@@ -232,9 +232,9 @@ Vikki Gore swept in first, purple hair swaying free over her perky tits—she wo
 
 “Kneel, sweet one—taste your mistress,” she purred, her dominance a slow, smoldering ember.
 
-Vikki dropped to her knees, her voice crooning, reverent and syrupy, thick with last night’s echo. “Mistress, I’m yours—fuck, I screamed for you ‘til I couldn’t breathe last night.”
+Vikki dropped to her knees, her voice crooning, reverent and syrupy, thick with last night’s echo. “Yes Mistress.”
 
-Aerithyl’s grin sharpened—her hands rested on the throne’s arms as Vikki crawled closer, silks pooling around her knees, the violet glow of her cybernetics pulsing faintly against the stone, her shoulders hunching with devotion. She parted her legs wider, and Vikki tugged the sil Kewords aside, baring her own thighs—her tongue dove in, lapping slow and deliberate at Aerithyl’s clit, sucking ‘til it pulsed. Aerithyl moaned low, a controlled rumble, her head tilting back as pleasure coiled tight—Vikki’s breath hitched, her lips trembling against Aerithyl’s slick heat, her worship a steady hum filling the room with wet, rhythmic sounds, her fingers clutching the stone floor.
+Aerithyl’s grin sharpened—her hands rested on the throne’s arms as Vikki crawled closer, silks pooling around her knees, the violet glow of her cybernetics pulsing faintly against the stone, her shoulders hunching with devotion. She parted her legs wider, and Vikki tugged the silk aside, baring her own thighs—her tongue dove in, lapping slow and deliberate at Aerithyl’s clit, sucking ‘til it pulsed. Aerithyl moaned low, a controlled rumble, her head tilting back as pleasure coiled tight—Vikki’s breath hitched, her lips trembling against Aerithyl’s slick heat, her worship a steady hum filling the room with wet, rhythmic sounds, her fingers clutching the stone floor.
 
 “Deeper, pet—make me feel it,” she purred, her crimson eyes half-lidded.
 
@@ -262,7 +262,7 @@ Aerithyl laughed, a low, velvet hum—she nodded once, slow and deliberate, her 
 
 Tessa purred, gratitude flashing across her face—she lay on her back, scooting beneath Vikki’s hips, her red latex catsuit peeling down her slim thighs as she settled under Vikki’s dripping pussy. Vikki sank lower, sitting on Tessa’s face, rubbing her slick heat against Tessa’s hungry mouth as Tessa licked up with a reverent purr, her tail lashing the stone, her nipple rings glinting faintly. Vikki gasped, her rhythm stuttering as she alternated licks between Aerithyl’s clit and Nyx’s pussy, her hands digging into the floor, her cybernetics pulsing brighter—Aerithyl’s growl rumbled, her hands gripping Nyx’s thighs, keeping her spread as the chain of heat unfolded, her pleasure coiling tight from Vikki’s strained worship, her robe slipping further to bare her flushed skin.
 
-“Lick her good, Tessa—please your sisters,” she purred, her crimson eyes blazing.
+“Lick her good, Tessa—please your sister,” she purred, her crimson eyes blazing.
 
 Syl Drathar slipped in quiet, a soft shadow in the neon glow—white pixie hair framed her delicate drow face, a silver lip piercing glinting on her lower lip as she bit it shyly, her lithe frame gleaming in a teal lace bodysuit, sheer and clinging, hugging her full tits and toned ass where teal cybernetic lines traced her spine and curled under her cheeks, glowing soft against her dark skin. A soft velvet collar hugged her throat, its silver ring glinting—her fingers fiddled with it, trembling with need as she paused, her slender legs shifting nervously, her breath catching at the sight before her. Aerithyl’s gaze caught her, her moan deepening as Vikki licked her and Nyx, Tessa tonguing Vikki from below—she reached to the throne’s side, tossing a thick, double-headed dildo to Syl, her voice cutting sharp and silken.
 
