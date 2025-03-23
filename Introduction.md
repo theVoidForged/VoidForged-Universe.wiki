@@ -102,7 +102,7 @@ In the VoidForged universe, magic is the **Aetheric Flow**, a primal force woven
 
 ### The Disciplines of Aetheric Flow
 
-- **Glyphs**: Static symbols—etched in steel, tattooed on flesh, or burned into the air—Glyphs trigger precise, pre-set effects. They flare as wards against Voidspawn, shred intruders with traps, or open neon-lit portals. Preparation is key; a flawed design turns them to dead ink. Cyber mages and planners favor their reliability. On Irul-4, Aliwa’s Glyph of Shattering cleaved a Drek’Nar overseer’s armor in a single pulse.
+- **Glyphs**: Static symbols—etched in steel, tattooed on flesh, or burned into the air—Glyphs trigger precise, pre-set effects. They flare as wards against Voidspawn, shred intruders with traps, or open neon-lit portals. Preparation is key; a flawed design turns them to dead ink. Cyber mages and planners favor their reliability. Aliwa’s Glyph of Shattering cleaved a Drek’Nar overseer’s armor in a single pulse.
 
 - **Chants**: Spoken or coded bursts—roars, whispers, or digital pulses—Chants reshape reality in an instant. A word hurls fire, twists minds, or banishes foes to the Void, but a slipped syllable risks warping the caster’s sanity. Chaotic and Malevolent casters thrive on their wild edge. Astra Drekari’s frenzied Chants sowed discord in the Great Wars, clashing with Ordo’s measured tones.
 
