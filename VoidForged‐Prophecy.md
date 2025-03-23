@@ -54,7 +54,7 @@ This prophecy, whispered by **Deep**-seers and etched in rebel slums, foretells 
 
 ---
 
-## Part 18: The Quest for the VoidForge Shards
+## Part 1: The Quest for the VoidForge Shards
 
 ### Introduction
 
@@ -150,7 +150,7 @@ The shard quests began in the Second Age, sparked by Aliwa’s Life Shard claim,
 
 ---
 
-## Part 19: The Hunt for the Water Shard - The Thalassar Descent
+## Part 2: The Hunt for the Water Shard - The Thalassar Descent
 
 ### Introduction
 
@@ -215,7 +215,7 @@ The **Thalassar Descent** echoes the **First Hunt**, where Thalaxar drowned chas
 
 ---
 
-## Part 20: The Hunt for the Fire Shard - The Ignisar Inferno
+## Part 3: The Hunt for the Fire Shard - The Ignisar Inferno
 
 ### Introduction
 
@@ -280,7 +280,7 @@ The **Ignisar Inferno** mirrors the **Thalassar Descent**, its chaos amplifying 
 
 ---
 
-## Part 21: The Hunt for the Life Shard - The Vitaris Rebirth
+## Part 4: The Hunt for the Life Shard - The Vitaris Rebirth
 
 ### Introduction
 
@@ -345,7 +345,7 @@ The **Vitaris Rebirth** echoes Aliwa’s rebellion, Sylvara’s alliance a nod t
 
 ---
 
-## Part 22: The Hunt for the Time Shard - The Tempusar Paradox
+## Part 5: The Hunt for the Time Shard - The Tempusar Paradox
 
 ### Introduction
 
@@ -410,7 +410,7 @@ The **Tempusar Paradox** ties to the **First Hunt**’s echoes, Zahraxis a relic
 
 ---
 
-## Part 23: The Hunt for the Poison Shard - The Venomara Crucible
+## Part 6: The Hunt for the Poison Shard - The Venomara Crucible
 
 ### Introduction
 
@@ -475,7 +475,7 @@ The **Venomara Crucible** echoes the Unbound’s past shard hunts, Malzethra a r
 
 ---
 
-## Part 24: The Hunt for the Blood Shard - The Hemasar Reckoning
+## Part 7: The Hunt for the Blood Shard - The Hemasar Reckoning
 
 ### Introduction
 
@@ -540,7 +540,7 @@ The **Hemasar Reckoning** echoes Bloodcrest pride, Gorvax a fallen hero of their
 
 ---
 
-## Part 25: The Hunt for the Darkness Shard - The Nocturnis Eclipse
+## Part 8: The Hunt for the Darkness Shard - The Nocturnis Eclipse
 
 ### Introduction
 
@@ -605,7 +605,7 @@ The **Nocturnis Eclipse** echoes Shadowscale ambition, Nythraxis a spawn of thei
 
 ---
 
-## Part 26: The Hunt for the Earth Shard - The Terrakon Quake
+## Part 9: The Hunt for the Earth Shard - The Terrakon Quake
 
 ### Introduction
 
@@ -670,7 +670,7 @@ The **Terrakon Quake** echoes Thorntail resilience, Kragmora a relic of Shamash�
 
 ---
 
-## Part 27: The Hunt for the Air Shard - The Aerithar Tempest
+## Part 10: The Hunt for the Air Shard - The Aerithar Tempest
 
 ### Introduction
 
@@ -735,7 +735,7 @@ The **Aerithar Tempest** crowns the shard hunts, Veylax a remnant of Fallen chao
 
 ---
 
-## Part 28: The Reforging of the VoidForge - The Galactic Crucible
+## Part 11: The Reforging of the VoidForge - The Galactic Crucible
 
 ### Introduction
 
