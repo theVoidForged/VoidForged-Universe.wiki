@@ -50,7 +50,7 @@ A galaxy lost, or redefined.
 
 ---
 
-This prophecy, whispered by **Deep**-seers and etched in rebel slums, foretells the shard hunts (Parts 19-27), the reforging (Part 28), and the Fourth Age’s fragile promise. It hints at the **VoidForged**—Maris, Dren, Elara, Kael, Tavra—as harbingers of change, yet warns of lingering threats: Fallen betrayal, Void instability, or their own hubris. The "traitor’s kiss" nods to recurring Fallen temptations (e.g., Gorak, Torvax, Sylrin), while the "spark in shattered lore" suggests secrets yet uncovered.
+This prophecy, whispered by **Deep**-seers and etched in rebel slums, foretells the shard hunts (Parts 1-11), the reforging (Part 12), and the Fourth Age’s fragile promise. It hints at the **VoidForged**—Maris, Dren, Elara, Kael, Tavra—as harbingers of change, yet warns of lingering threats: Fallen betrayal, Void instability, or their own hubris. The "traitor’s kiss" nods to recurring Fallen temptations (e.g., Gorak, Torvax, Sylrin), while the "spark in shattered lore" suggests secrets yet uncovered.
 
 ---
 
@@ -58,7 +58,7 @@ This prophecy, whispered by **Deep**-seers and etched in rebel slums, foretells 
 
 ### Introduction
 
-Scattered across the *VoidForged* galaxy, the **VoidForge**—the Old Gods’ shattered tool of creation—lies in nine pieces, each imbued with an elemental essence: water, air, earth, fire, life, time, poison, blood, and darkness. These shards, sought by the Drek’Nar factions (Ordo Drek’Nari Preatorium, Astra Drekari, The Unbound) and the Void Forger’s rebels, promise godlike power to their wielders, dubbed **VoidForged**. Set in the Third Age’s 50,000-year span, this part chronicles the perilous hunts for these relics, their guardians, and the cosmic stakes of their reunion, weaving a tapestry of adventure, betrayal, and divine wrath.
+Scattered across the *VoidForged* galaxy, the **VoidForge**—the Old Gods’ shattered tool of creation—lies in millions of pieces, each imbued with an elemental essence: water, air, earth, fire, life, time, poison, blood, and darkness. These shards, sought by the Drek’Nar factions (Ordo Drek’Nari Preatorium, Astra Drekari, The Unbound) and the Void Forger’s rebels, promise godlike power to their wielders, dubbed **VoidForged**. Set in the Third Age’s 50,000-year span, this part chronicles the perilous hunts for these relics, their guardians, and the cosmic stakes of their reunion, weaving a tapestry of adventure, betrayal, and divine wrath.
 
 ### The Nine Shards: Locations and Guardians
 
