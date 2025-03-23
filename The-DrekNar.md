@@ -209,6 +209,3 @@ Wired-In Tie: Aelthara’s dominance leans Tyrant’s Dominion, Vikki’s loyalt
 The Drek’Nar’s history pivots on the Great Wars, a 10,000-year stalemate echoing the War of the Roses. After defeating the Xar’Kaan, the factions—Ordo, Astra, Unbound—turned on each other:
 First War (The Rift of Sol’Vax): Sparked by a star system dispute, Vytharaxus (Ordo) clashed with Astra’s Turoz and Unbound’s Arkalian. Millions died, ending in a ceasefire—galactic scars remain.
 Outcome: A fragile truce, with each faction controlling a third of the Milky Way, their broods and pantheon fueling endless tension.
-Integration with Wired-In
-In Wired-In, the Drek’Nar’s Unbound faction backs Kael Druun, an ork slaver on Zarath-9, hinting at their galaxy-wide schemes. Aelthara’s resistance ties into the broader prophecy of a key figure—perhaps echoing Aliwa’s role in the main VoidForged saga.
-
