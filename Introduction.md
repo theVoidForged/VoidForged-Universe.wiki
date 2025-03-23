@@ -116,7 +116,7 @@ In the VoidForged universe, magic is the **Aetheric Flow**, a primal force woven
 
 ### The Voidforge and Aethyrs
 
-- **The Voidforge**: A shattered relic of the Old Gods, the Voidforge supercharges Aetheric Flow across all disciplines—Glyphs strike harder, Chants echo truer, Bindings endure longer, Bonds pulse stronger, Wells burn wilder, and Forms hit fiercer. Lost after the gods’ ascent, it awoke in Aliwa’s hands on Irul-4. Its completion could heal or doom the galaxy, a Third Age dilemma.
+- **The Voidforge**: A shattered relic of the Old Gods, the Voidforge supercharges Aetheric Flow across all disciplines—Glyphs strike harder, Chants echo truer, Bindings endure longer, Bonds pulse stronger, Wells burn wilder, and Forms hit fiercer. Shattered after the gods’ ascent, it awoke after a piece of it ended up in Aliwa’s hands after contact with a well. Its completion could heal or doom the galaxy, a Third Age dilemma.
 
 - **The Aethyrs**: Ghostly remnants of the Old Gods, the Aethyrs haunt the Voidforge and its Wells, offering wisdom or ruin—Glyphs to etch, Chants to voice, Bindings to weave, Bonds to forge, Wells to tap, and Forms to master. The Drek’Nar worshipped them; Aliwa bent them to her will. Humans now hear their whispers through cracked Voidgates, a double-edged lure.
 
