@@ -130,11 +130,11 @@ In the VoidForged universe, magic is the **Aetheric Flow**, a primal force woven
 
 ## Technology
 
-In the *VoidForged* universe, technology is a gritty fusion of science, engineering, and magic—a cornerstone of a galaxy teeming with tens of sextillions, where neon-lit sprawls and barbaric warzones collide. Defined by **six pillars**—Cybernetics, Genetic Augmentation, Nanotechnology, Consciousness Encoding, Void Technology, and Magic—it shapes combat and society across the Drek’Nar factions (Ordo Drek’Nari Praetorium, Astra Drekari, Unbound) and beyond. Each faction wields all six, though their reliance varies, reflecting their philosophies of order, freedom, or chaos. From star-spanning Voidgates to enchanted blades, technology is both a lifeline and a weapon, forged in brilliance and paid for in blood.
+In the *VoidForged* universe, technology is a gritty fusion of science, engineering, and magic—a cornerstone of a galaxy teeming with tens of sextillions, where neon-lit sprawls and barbaric warzones collide. Defined by **seven pillars**—Cybernetics, Genetic Augmentation, Nanotechnology, Consciousness Encoding, Void Technology, symbiotes and Magic—it shapes combat and society across the Drek’Nar factions (Ordo Drek’Nari Praetorium, Astra Drekari, Unbound) and beyond. Each faction wields all six, though their reliance varies, reflecting their philosophies of order, freedom, or chaos. From star-spanning Voidgates to enchanted blades, technology is both a lifeline and a weapon, forged in brilliance and paid for in blood.
 
 ---
 
-### The Six Pillars of Society and Combat
+### The Seven Pillars of Society and Combat
 
 #### Cybernetics
 - **Description**: Mechanical or electronic enhancements that boost or replace biological functions, Cybernetics range from glyph-etched limbs for strength to neural implants for hacking or spellcasting. Luca, a full-conversion cyborg pilot, exemplifies their use, her seamless flesh-machine hybrid excelling in mobility and system integration.
@@ -160,6 +160,15 @@ In the *VoidForged* universe, technology is a gritty fusion of science, engineer
 - **Description**: Harnessing the Void’s chaotic energy, Void Technology powers travel and weapons via glyph-etched machinery and Aetheric Flow. Rook’s smuggling runs rely on Voidcraft and Voidgates, threading the Void’s dangers for profit—a feared necessity binding the galaxy.
 - **Faction Reliance**: All Drek’Nar factions depend on it—Ordo for control, Astra for freedom, Unbound for terror—its mastery defining their empires.
 - **Societal Role**: It connects worlds, yet its volatility—spawning Voidspawn or madness—makes it a gamble of progress.
+
+#### Symbiotes
+- **Description**: Fusing flesh with Void-spawned parasites, Symbiotes grant unnatural strength, senses, or resilience through a symbiotic bond. A Watcher’s whispered pact with their writhing companion turns bone to steel, while an Unbound warrior’s feral rage feeds their coiling ally—a dark gift from the abyss.
+- **Faction Reliance**: The **Order of the Watchers** wield them for divine retribution, their Fallen Aethyrs merging with Symbiotes to enforce celestial will; **The Unbound** embrace them for chaos, amplifying their terror; the **Forsaken**—outcast hybrids—depend on them for survival in a galaxy that shuns them.
+- **Societal Role**: Shunned by Drek’Nar orthodoxy and human enclaves, Symbiotes mark their bearers as pariahs—feared for their power, cursed for their cost. The bond demands sacrifice—sanity, autonomy, or life—yet offers dominion over flesh and Void alike.
+
+### Lore
+
+In the First Age, the **Order of the Watchers**—Fallen Aethyrs cast from grace—discovered Symbiotes in the **Ebon Abyss** of **Nocturnis**, binding them through rituals etched in shadow. The **Unbound** stole this secret, their chaos-pits on **Venomara** birthing feral variants, while the **Forsaken**—mutated remnants of Drek’Nar experiments—clung to them in exile on worlds like **Ecliptar**. Unlike **Void Technology**’s machinery or **Consciousness Encoding**’s digital permanence, Symbiotes are alive, their tendrils weaving into hosts, a forbidden edge in a galaxy of scales. By the Second Age, their use fractured societies—Drek’Nar branded them heresy, humans recoiled from their grotesquery—yet their bearers thrived in the margins. In the Third Age, modern Earth whispers of these “living demons,” relics of a lost era, their echoes in biotech labs or cultist dens.
 
 #### Magic
 - **Description**: The manipulation of Aetheric Flow through Glyphs, Chants, Bindings, Bonds, Wells, and Forms, Magic fuels combat (Forms’ force blasts) and society (Bindings’ rituals). Aliwa’s rebellion wielded it against Drek’Nar tyranny, proving its raw might.
