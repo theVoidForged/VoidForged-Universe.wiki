@@ -116,17 +116,29 @@ In the VoidForged universe, magic is the **Aetheric Flow**, a primal force woven
 
 ## Sources of Magic
 ### Aethyric Magic: 
-From Aethyrs—order and light. Creates, protects, enhances; communes with divine. Pros: Potent, precise. Cons: Demands loyalty, burns the unworthy.
+From Aethyrs—order and light. Creates, protects, enhances; communes with divine. 
+- Pros: Potent, precise. 
+- Cons: Demands loyalty, burns the unworthy.
 ### Void Magic: 
-From Fallen Aethyrs and the Void—chaos and dark. Destroys, corrupts, summons; trades with eldritch. Pros: Limitless, raw. Cons: Risks madness, possession.
+From Fallen Aethyrs and the Void—chaos and dark. Destroys, corrupts, summons; trades with eldritch. 
+- Pros: Limitless, raw. 
+- Cons: Risks madness, possession.
 ### Blood Magic: 
-From life/death—blood, flesh, souls. Heals, binds, necromances; visceral and sacrificial. Pros: Personal, strong. Cons: Drains vitality, taboo.
+From life/death—blood, flesh, souls. Heals, binds, necromances; visceral and sacrificial. 
+- Pros: Personal, strong. 
+- Cons: Drains vitality, taboo.
 ### Elemental Magic: 
-From nature—fire, water, earth, air, wood, metal. Shapes elements, abundant. Pros: Adaptable, plentiful. Cons: Environment-dependent, fickle.
+From nature—fire, water, earth, air, wood, metal. Shapes elements, abundant. 
+- Pros: Adaptable, plentiful. 
+- Cons: Environment-dependent, fickle.
 ### Cyber Magic: 
-From tech—circuits, implants. Hacks, boosts, fires; synthetic edge. Pros: Fast, futuristic. Cons: Glitch-prone, tech-reliant.
+From tech—circuits, implants. Hacks, boosts, fires; synthetic edge. 
+- Pros: Fast, futuristic. 
+- Cons: Glitch-prone, tech-reliant.
 ### Nature Magic: 
-From the wild—plants, beasts, Fae. Grows, heals, communes; subtle life. Pros: Enduring, harmonious. Cons: Weak in urban sprawls, Fae whims.
+From the wild—plants, beasts, Fae. Grows, heals, communes; subtle life. 
+- Pros: Enduring, harmonious. 
+- Cons: Weak in urban sprawls, Fae whims.
 
 ### The Voidforge and Aethyrs
 
